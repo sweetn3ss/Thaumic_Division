@@ -395,7 +395,7 @@ class cfgVehicles {
 				condition = "true";
 				exceptions[]={};
 				distance = 1.5;
-				statement = "player addItem 'cigs_morley_cig0'; _target say3D 'cigs_unwrap_01'";
+				statement = "player addItem 'cigs_morley_cig0_nv'; _target say3D 'cigs_unwrap_01'";
 			};
 		};
 	};

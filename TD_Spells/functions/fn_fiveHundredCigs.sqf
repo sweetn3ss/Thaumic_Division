@@ -1,0 +1,1 @@
+createVehicle ["TD_Summon_Cigarettes_FH",[] call TD_fnc_getLookAtPos];
