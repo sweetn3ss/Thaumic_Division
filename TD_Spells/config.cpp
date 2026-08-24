@@ -24,6 +24,9 @@ class cfgFunctions {
             class summonBonfire {}; // TD_Spells_fnc_summonBonfire
             class fiveHundredCigs {}; // TD_Spells_fnc_fiveHundredCigs
             class fireball {}; // TD_Spells_fnc_fireball
+            class zLightning {}; // TD_Spells_fnc_zLightning
+            class healingTouch {}; // TD_Spells_fnc_healingTouch
+            class magicNarcan {}; // TD_Spells_fnc_magicNarcan
         };
     };
     class TD_Init {
@@ -39,20 +42,38 @@ class Thaumic_Division_Spells {
     class TD_Bonfire {
         name = "Summon Bonfire";
         description = "Summons a bonfire at the target location.";
-        reagents[] = {"TD_Reagent_Basic_Coal","TD_Reagent_Basic_Stone"};
+        reagents[]={};
         spellFunction = "TD_Spells_fnc_summonBonfire";
     };
     class TD_Cigarettes {
         name = "Font of Cigarettes";
         description = "Summons a pack of cigarettes at the target location.";
-        reagents[] = {"TD_Reagent_Basic_Coal"};
+        reagents[]={};
         spellFunction = "TD_Spells_fnc_fiveHundredCigs";
     };
     class TD_Fireball {
         name = "Fireball";
         description = "Gives the player a bottle of Fireball.";
-        reagents[] = {"TD_Reagent_Basic_Coal"};
+        reagents[]={};
         spellFunction = "TD_Spells_fnc_fireball";
+    };
+    class TD_Lightning {
+        name = "Lightning";
+        description = "Strikes the target location with a bolt of lightning.";
+        reagents[]={};
+        spellFunction = "TD_Spells_fnc_zLightning";
+    };
+    class TD_Healing_Touch {
+        name = "Healing Touch";
+        description = "Heals the target player.";
+        reagents[]={};
+        spellFunction = "TD_Spells_fnc_healingTouch";
+    };
+    class TD_Narcan {
+        name = "Magic Narcan";
+        description = "Applies Naloxone to the target player.";
+        reagents[]={};
+        spellFunction = "TD_Spells_fnc_magicNarcan";
     };
 };
 class cfgWeapons {
@@ -162,7 +183,10 @@ class cfgGlasses {
         spells[]= {
             "TD_Bonfire",
             "TD_Cigarettes",
-            "TD_Fireball"
+            "TD_Fireball",
+            "TD_Lightning",
+            "TD_Healing_Touch",
+            "TD_Narcan"
         };
         ACE_Color[] = {0,0,0};
         hiddenSelections[] = {"camo1","camo2"};
