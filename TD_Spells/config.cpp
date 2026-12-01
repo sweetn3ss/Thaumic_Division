@@ -42,37 +42,37 @@ class Thaumic_Division_Spells {
     class TD_Bonfire {
         name = "Summon Bonfire";
         description = "Summons a bonfire at the target location.";
-        reagents[]={};
+        soundParams[]={};
         spellFunction = "TD_Spells_fnc_summonBonfire";
     };
     class TD_Cigarettes {
         name = "Font of Cigarettes";
         description = "Summons a pack of cigarettes at the target location.";
-        reagents[]={};
+        soundParams[]={};
         spellFunction = "TD_Spells_fnc_fiveHundredCigs";
     };
     class TD_Fireball {
         name = "Fireball";
         description = "Gives the player a bottle of Fireball.";
-        reagents[]={};
+        soundParams[]={};
         spellFunction = "TD_Spells_fnc_fireball";
     };
     class TD_Lightning {
         name = "Lightning";
         description = "Strikes the target location with a bolt of lightning.";
-        reagents[]={};
+        soundParams[]={};
         spellFunction = "TD_Spells_fnc_zLightning";
     };
     class TD_Healing_Touch {
         name = "Healing Touch";
         description = "Heals the target player.";
-        reagents[]={};
+        soundParams[]={};
         spellFunction = "TD_Spells_fnc_healingTouch";
     };
     class TD_Narcan {
         name = "Magic Narcan";
         description = "Applies Naloxone to the target player.";
-        reagents[]={};
+        soundParams[]={};
         spellFunction = "TD_Spells_fnc_magicNarcan";
     };
 };
